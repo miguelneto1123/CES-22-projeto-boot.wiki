@@ -1,0 +1,1 @@
+É isso, o bloco de notas está terminado. Na aba *releases* está o código completo. Um vídeo explicando o funcionamento pode ser visto [aqui](https://www.youtube.com/watch?v=hwuOrE95lwg).
